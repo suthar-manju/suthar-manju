@@ -1,12 +1,14 @@
-# Hi, I'm Manju Suthar 👋
+# Manju Suthar
 
-**Business Analyst (Fresher) | Business Intelligence & Analysis**
+**Business Analyst | SQL • Power BI • Excel • Tableau • Python • Jira • BRD/FRD & UAT**
+📍 Greater Nashik Area, India
 
-Business Analyst fresher with a PGCM in Business Analytics. I translate business needs into clear technical requirements: BRDs, FRDs, user stories, acceptance criteria, UAT plans, and process flows. I back them with SQL-based analysis and dashboards. My earlier finance background (CA articleship) gives me an eye for data accuracy and process control.
+Business Analyst with a PGCM in Business Analytics from MIT School of Distance Education, Pune (9.91 CGPA) and a B.Com from BYK College of Commerce, Nashik. I work where business needs meet data and technology, turning unclear requirements into documented, testable solutions and clear reporting.
 
-**Requirements & Documentation:** BRD · FRD · User Stories · Acceptance Criteria · MoSCoW Prioritization · Traceability Matrix · UAT
-**Process & Analysis:** As-Is / To-Be Mapping (BPMN) · Gap Analysis · Root Cause Analysis
-**Tools:** JIRA · Confluence · SQL · Excel · Power BI · Tableau · Python (basic) · Postman / OpenAPI
+**Core strengths**
+- Business analysis: requirements gathering, BRD/FRD, user stories, UAT, process mapping
+- Data and reporting: SQL, Power BI, Tableau, Excel, Python
 
-📫 manjusuthar8767@gmail.com | [LinkedIn](https://linkedin.com/in/manju-suthar)
+📫 [LinkedIn](https://www.linkedin.com/in/manju-suthar) · manjusuthar8767@gmail.com
 
+**Open to:** Business Analyst, Junior BA and Data Analyst roles
