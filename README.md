@@ -9,6 +9,6 @@ Business Analyst with a PGCM in Business Analytics from MIT School of Distance E
 - Business analysis: requirements gathering, BRD/FRD, user stories, UAT, process mapping
 - Data and reporting: SQL, Power BI, Tableau, Excel, Python
 
-📫 [LinkedIn](https://www.linkedin.com/in/manju-suthar) · manjusuthar8767@gmail.com
+LinkedIn:(https://www.linkedin.com/in/manju-suthar) · manjusuthar8767@gmail.com · Portfolio: https://suthar-manju.github.io/
 
 **Open to:** Business Analyst, Junior BA and Data Analyst roles
